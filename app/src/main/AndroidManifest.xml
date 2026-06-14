@@ -1,0 +1,42 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="FlashPulsa"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FlashPulsa">
+        <activity android:name=".ui.admin.AdminActivity"/>
+
+        <!-- SPLASH SCREEN -->
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- LOGIN -->
+        <activity android:name=".ui.auth.LoginActivity" />
+
+        <!-- REGISTER -->
+        <activity android:name=".ui.auth.RegisterActivity" />
+
+        <!-- USER -->
+        <activity android:name=".ui.user.TopUpActivity" />
+        <activity android:name=".ui.user.HistoryActivity" />
+        <activity android:name=".ui.user.HomeUserActivity" />
+        <activity android:name=".ui.user.PaymentActivity" />
+        <activity android:name=".ui.user.PaymentSuccessActivity" />
+
+        <!-- 🔥 PROFILE -->
+        <activity android:name=".ui.user.ProfileActivity" />
+
+    </application>
+
+</manifest>
